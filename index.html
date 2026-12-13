@@ -1,0 +1,71 @@
+<!--Implement responsive Images , Videos and Text by using srcset , picture element and relative unit such as % , em , rem , vh and vw. Create fluid layouts that adjust dynamically based on sccreen size.-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>VIRAT KOHLI</h1>
+    <p>Absolute Destruction</p>
+</header>
+
+<main class="container">
+
+    <section class="section">
+        <h2>THE KING</h2>
+
+        <picture>
+            <source
+                media="(max-width: 600px)"
+                srcset="/web/ASSIGNMENT/ASSIGN8/image.jpeg">
+
+            <source
+                media="(max-width: 1024px)"
+            srcset="/web/ASSIGNMENT/ASSIGN8/image.jpeg">
+            <img
+            src="/web/ASSIGNMENT/ASSIGN8/image.jpeg"
+            srcset="/web/ASSIGNMENT/ASSIGN8/image.jpeg 480w,
+                        /web/ASSIGNMENT/ASSIGN8/image.jpeg 800w,
+                        /web/ASSIGNMENT/ASSIGN8/image.jpeg 1200w"
+                sizes="(max-width: 600px) 100vw,
+                       (max-width: 1024px) 80vw,
+                       70vw"
+                alt="Responsive landscape"
+                class="responsive-img">
+        </picture>
+    </section>
+
+    <section class="section">
+        <h2>THE G.O.A.T</h2>
+
+        <div class="video-container">
+            <video autoplay muted loop playsinline >
+                <source src="video.mp4"
+                        type="video/mp4" >
+                Your browser does not support video.
+            </video>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <h2>Total International Centuries - 86</h2>
+
+        <div class="cards">
+            <div class="card">Test - 30</div>
+            <div class="card">ODI - 55</div>
+            <div class="card">T20 - 1</div>
+        </div>
+    </section>
+
+</main>
+</body>
+</html>
