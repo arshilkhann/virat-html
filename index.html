@@ -7,7 +7,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Website</title>
+    <title>Responsive Website</title>    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,16 +25,16 @@
         <picture>
             <source
                 media="(max-width: 600px)"
-                srcset="/web/ASSIGNMENT/ASSIGN8/image.jpeg">
+                srcset="image.jpeg">
 
             <source
                 media="(max-width: 1024px)"
-            srcset="/web/ASSIGNMENT/ASSIGN8/image.jpeg">
+                srcset="image.jpeg">
             <img
-            src="/web/ASSIGNMENT/ASSIGN8/image.jpeg"
-            srcset="/web/ASSIGNMENT/ASSIGN8/image.jpeg 480w,
-                        /web/ASSIGNMENT/ASSIGN8/image.jpeg 800w,
-                        /web/ASSIGNMENT/ASSIGN8/image.jpeg 1200w"
+                src="image.jpeg"
+                srcset="image.jpeg 480w,
+                        image.jpeg 800w,
+                        image.jpeg 1200w"
                 sizes="(max-width: 600px) 100vw,
                        (max-width: 1024px) 80vw,
                        70vw"
@@ -57,12 +57,27 @@
 
 
     <section class="section">
-        <h2>Total International Centuries - 86</h2>
+        <h2>Total International Centuries - 87</h2>
 
         <div class="cards">
-            <div class="card">Test - 30</div>
-            <div class="card">ODI - 55</div>
-            <div class="card">T20 - 1</div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="TEST.jpg" alt="Test - 30" class="card-img">
+                </div>
+                <div class="card-label">Test - 30</div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="ODI.jpg" alt="ODI - 56" class="card-img">
+                </div>
+                <div class="card-label">ODI - 56</div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="T20.jpg" alt="T20 - 1" class="card-img">
+                </div>
+                <div class="card-label">T20 - 1</div>
+            </div>
         </div>
     </section>
 
